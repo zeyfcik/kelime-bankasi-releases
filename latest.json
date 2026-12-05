@@ -1,0 +1,14 @@
+{
+  "version": "1.0.1",
+  "notes": "Test",
+  "exe": {
+    "version": "1.0.1",
+    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.1/KelimeBankasi.exe",
+    "sha256": "ecd9797e360399dff1ab15d6dfcbff1a253838e8087914019ee6269bde4856e1"
+  },
+  "apk": {
+    "version": "1.0.1",
+    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.1/KelimeBankasi.apk",
+    "sha256": "62ededff59db2a5c64e8d72a216b8f4c377ae3f705cd9d9563ca7f382f2d37d4"
+  }
+}
