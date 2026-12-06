@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "notes": "Optimizasyon Ve Sesler Eklendi",
+  "version": "1.0.4",
+  "notes": "Test",
   "exe": {
-    "version": "1.0.3",
-    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.3/KelimeBankasi.exe",
-    "sha256": "2b622da822295fd89434a721210e5befffd0454ab7481b60fbeb162c294b7ae7"
+    "version": "1.0.4",
+    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.4/KelimeBankasi.exe",
+    "sha256": "10db0ab56f71a6e1b2bd173adc062dfce8b09bdb2ed676096c13a02e5ed5c98b"
   },
   "apk": {
     "version": "1.0.2",
