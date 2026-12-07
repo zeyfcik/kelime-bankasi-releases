@@ -1,10 +1,10 @@
 {
-  "version": "1.0.5",
-  "notes": "Test V3",
+  "version": "1.0.6",
+  "notes": "Test V4",
   "exe": {
-    "version": "1.0.5",
-    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.5/KelimeBankasi.exe",
-    "sha256": "a6d483da1cd374a2d66a15c823c80d8d542ece773dc231c538b0f9b3417657f2"
+    "version": "1.0.6",
+    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.6/KelimeBankasi.exe",
+    "sha256": "5a6b1d9dcc75238867f0a03025e711beb50f74bbaa737f362986097215b501fb"
   },
   "apk": {
     "version": "1.0.2",
