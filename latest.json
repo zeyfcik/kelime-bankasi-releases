@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "notes": "Test V4",
+  "version": "1.0.7",
+  "notes": "Yeni oyun modları eklendi optimizasyon geliştirildi yeni sesler eklendi ve daha fazlası..",
   "exe": {
-    "version": "1.0.6",
-    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.6/KelimeBankasi.exe",
-    "sha256": "5a6b1d9dcc75238867f0a03025e711beb50f74bbaa737f362986097215b501fb"
+    "version": "1.0.7",
+    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.7/KelimeBankasi.exe",
+    "sha256": "19c8c5d5ec66f7272a61cac0afad4983627900449cba1cde206d8a5f1dfe62e7"
   },
   "apk": {
     "version": "1.0.2",
