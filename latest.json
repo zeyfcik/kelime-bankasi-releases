@@ -1,10 +1,10 @@
 {
-  "version": "1.0.8",
-  "notes": "Güncelleme V5",
+  "version": "1.0.9",
+  "notes": "Son",
   "exe": {
-    "version": "1.0.8",
-    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.8/KelimeBankasi.exe",
-    "sha256": "28396f45f865d87da0d52ada3e3c63e828f11fa7d335448b7dc2f90c8796c376"
+    "version": "1.0.9",
+    "url": "https://github.com/zeyfcik/kelime-bankasi-releases/releases/download/v1.0.9/KelimeBankasi.exe",
+    "sha256": "26b192f2cb335b9a741a1f3ffb7195cc3d5ed3b72110f8c27e5d14ac2a952678"
   },
   "apk": {
     "version": "1.0.2",
